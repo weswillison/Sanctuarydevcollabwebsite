@@ -13,11 +13,11 @@ import { ImageWithFallback } from "@/app/components/figma/ImageWithFallback";
 import { useSEO } from "@/app/hooks/useSEO";
 import heroImage from "figma:asset/e04b5ddcf6b09092fedb3464492259e9e686797c.png";
 import cricketDentonImage from "figma:asset/0c3216a43fa67afce06141b76c66a1b76af289e1.png";
-import glennMcDowellImage from "figma:asset/1b7b415f562441031e1e8dcd5d5a83039116b7c1.png";
 import daveBrindleyImage from "figma:asset/7014f2814f9b68183784c6c5453d179ffb444c02.png";
 import mattPeaceImage from "@/assets/mattPeaceProfile.JPG";
 import wesWillisonImage from "@/assets/wesProfilePic.jpg";
 import jasonBoyersImage from "@/assets/jasonBoyersProfile.jpeg";
+import timBrokoppImage from "@/assets/timBrokoppProfile.jpg";
 
 export function About() {
   useSEO({
@@ -56,9 +56,9 @@ export function About() {
       bio: "Dave has worked for Cru (Campus Crusade) for over 20 years, the last 16 in West Philly. The past 3 years, he has worked under Cru's City ministry embedded at Resurrection Philadelphia, focusing on efforts to leverage their properties for greater missional engagement. Outside of ministry, he is the zoning chair for Walnut Hill Community Association and is an organizer for the 5th Sq, a pro-housing organization. Dave can often be found biking around the city he loves.",
     },
     {
-      name: "Glenn McDowell",
-      image: glennMcDowellImage,
-      bio: "Glenn grew up in Paraguay, South America and immigrated to the United States in high school. He has a heart for the poor, the marginalized, the voiceless and powerless. He and his wife Connie have adopted four children, three with special needs. He is on the board of Compound Impact which provides housing for refugees and is City Pastor at Liberti Riverwards Church.",
+      name: "Tim Brokopp",
+      image: timBrokoppImage,
+      bio: "Tim brings more than 25 years of nonprofit leadership experience in finance, operations, and international development. He leads NonProfit Impact Advisors, which helps small and mid-sized nonprofits with bookkeeping, financial management, operations and strategy. He also co-founded Amoveo Group, which partners with local leaders on community projects in Mexico, Philadelphia, and Ireland. At Sanctuary, Tim leads funding strategy and business development, helping shape the research model and proposals that will place regional pastoral workers alongside local churches. Tim grew up in Central Africa, later led organizations in Gabon, and speaks fluent French. He holds a BA in religion and intercultural studies from Nyack College and lives in Media, PA.",
     },
     {
       name: "Jason Boyers",
